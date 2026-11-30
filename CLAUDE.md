@@ -27,7 +27,7 @@
 
 - 2026-10-18 (집): Mac 재설치로 예전 Claude Code 기록이 사라짐. `ANALYTICS_KEY`를 새로 정해 통계 서버를 다시 배포함. 가이드 3에 "키를 잊어버렸을 때" 추가. gh 로그인(KNUSCISLAB), Sveltia CMS 토큰 재발급.
 - 2026-11-13 (클라우드): 저장소 공개(public) 유지로 결정. 무료 GitHub Pages는 public이어야 하고, 저장소와 커밋 기록에 비밀값이 없음을 확인함. 개인 계정 djsuh가 홈페이지 저장소에 Star를 누름(Mac에서 한 커밋이 djsuh 잔디밭에 잡히도록).
-- 2026-11-30 (클라우드): 학부생 노종우(Jongwoo Ro) 추가. 사람 구분에 `undergrad`(학부연구생)를 새로 만듦. `app.js`, `i18n.js`, `admin/config.yml`, `.pages.yml` 네 곳에 추가함. 기존 `intern`은 학석사 통합과정이라 학부생과 구분함.
+- 2026-11-30 (클라우드): 학부생 노종우(Jongwoo Ro) 추가. 사람 구분에 `undergrad`(학부연구생, 영어 Undergraduate students)를 새로 만듦. `app.js`, `i18n.js`, `admin/config.yml`, `.pages.yml` 네 곳에 추가함. 기존 `intern`은 학석사 통합과정이라 학부생과 구분함.
 
 ## 남은 일
 

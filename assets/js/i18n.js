@@ -23,7 +23,7 @@ window.I18N = {
     people_title: 'Researchers', people_lead: 'Researchers and students who work on Energy AI and Industrial AI.',
     prof_title: 'Professor', prof_lead: 'Principal investigator of the SCIS Lab.',
     professor: 'Principal investigator', bio: 'Biography', activities: 'Professional service', talks: 'Invited talks', press: 'Press',
-    role_postdoc: 'Postdoctoral researchers', role_researcher: 'Researchers', role_phd: 'PhD students', role_ms: 'MS students', role_intern: 'BS/MS integrated course students', role_undergrad: 'Undergraduate researchers', role_alumni: 'Alumni',
+    role_postdoc: 'Postdoctoral researchers', role_researcher: 'Researchers', role_phd: 'PhD students', role_ms: 'MS students', role_intern: 'BS/MS integrated course students', role_undergrad: 'Undergraduate students', role_alumni: 'Alumni',
     interests: 'Interests', cv: 'CV', scholar: 'Google Scholar', orcid: 'ORCID',
     // publications
     pubs_title: 'Publications', pubs_lead: 'Journal and conference papers since 2018, listed by year. Suh, D.* marks corresponding authorship.',
