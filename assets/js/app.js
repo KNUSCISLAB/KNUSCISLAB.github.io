@@ -467,7 +467,7 @@
         (p.homepage ? '<br><a href="' + esc(p.homepage) + '" target="_blank" rel="noopener">Web</a>' : '') + '</article>';
     }
     var groups = '';
-    ['postdoc', 'researcher', 'phd', 'ms', 'intern'].forEach(function (r) {
+    ['postdoc', 'researcher', 'phd', 'ms', 'intern', 'undergrad'].forEach(function (r) {
       var list = people.filter(function (p) { return p.role === r; });
       if (list.length) groups += '<section class="sec"><div class="wrap"><div class="sec-head"><h2>' + esc(t('role_' + r)) + '</h2><p>' + list.length + '</p></div><div class="people-grid">' + list.map(card).join('') + '</div></div></section>';
     });

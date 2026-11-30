@@ -309,6 +309,8 @@ collections:
       value: ms
     - label: 학석사 통합과정 (BS/MS integrated)
       value: intern
+    - label: 학부연구생 (Undergraduate)
+      value: undergrad
     - label: 졸업생 (Alumni)
       value: alumni
   - name: note
