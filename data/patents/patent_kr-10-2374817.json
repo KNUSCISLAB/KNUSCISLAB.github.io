@@ -1,6 +1,6 @@
 {
   "kind": "patent_kr",
-  "order": 4,
+  "order": 5,
   "country": "KR",
   "title_en": "Machine fault diagnosis method and system based on a high-performance deep neural network using clustering analysis of time-series features",
   "title_ko": "시계열 특성의 군집화 분석을 사용한 고성능 심층 신경망 기반의 기계 고장 진단 방법 및 시스템",

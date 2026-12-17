@@ -29,6 +29,7 @@
 - 2026-11-13 (클라우드): 저장소 공개(public) 유지로 결정. 무료 GitHub Pages는 public이어야 하고, 저장소와 커밋 기록에 비밀값이 없음을 확인함. 개인 계정 djsuh가 홈페이지 저장소에 Star를 누름(Mac에서 한 커밋이 djsuh 잔디밭에 잡히도록).
 - 2026-11-30 (클라우드): 학부생 노종우(Jongwoo Ro) 추가. 사람 구분에 `undergrad`(학부연구생, 영어 Undergraduate students)를 새로 만듦. `app.js`, `i18n.js`, `admin/config.yml`, `.pages.yml` 네 곳에 추가함. 기존 `intern`은 학석사 통합과정이라 학부생과 구분함.
 - 2026-11-30 (클라우드): 심사 중(Under review) 논문 정리. 2편 삭제(Enhanced Distillation by Masking…/IEEE T.E., Enhanced SoH Prediction…/RESS), 5편 추가(IEEE Access, Energy, J. Power Sources, EcoMat, ESWA). 교수님이 저자를 "…"로 주신 4편은 저자란에 "..."를 그대로 둠. 지금 심사 중은 8편.
+- 2026-12-17 (클라우드): 특허 "전력 데이터 결측값을 보간하기 위한 인공지능시스템 및 그 구동방법"을 출원 중에서 국내 등록특허로 옮김(등록 10-3061493). 2026-12-01 등록결정, 2026-12-09 등록공고(Google Patents 기준). 정확한 등록일(설정등록일)은 아직 공개 자료에 없어 등록공고일을 넣음. KIPRIS는 해외 접속이 막혀 클라우드 세션에서 열리지 않음. 이 세션 환경에 patents.google.com, kpat.kipris.or.kr 허용을 추가함.
 
 ## 남은 일
 
@@ -36,4 +37,5 @@
 - [ ] 초대 뒤 KNUSCISLAB 비밀번호 변경, 2단계 인증 켜기 (교수님이 직접)
 - [ ] 학교 MacBook Pro에서 `gh auth login`
 - [ ] 심사 중 논문 4편(Pagri 2편, Kim D., Park G.)의 "..."로 줄인 공저자 이름 채우기
+- [ ] 특허 10-3061493의 등록일을 KIPRIS나 특허증으로 확인 (지금은 등록공고일 2026-12-09)
 - [ ] djsuh 잔디밭에 10월 홈페이지 커밋이 보이는지 확인. 안 보이면 djsuh를 저장소 협업자로 초대
