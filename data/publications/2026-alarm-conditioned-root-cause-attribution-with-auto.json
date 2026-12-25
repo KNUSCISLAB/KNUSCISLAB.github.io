@@ -4,7 +4,7 @@
   "date": "2026-12",
   "order": null,
   "title": "Alarm-Conditioned Root Cause Attribution with Autoregressive Residuals and LLM Explanations for Industrial Control Systems",
-  "title_ko": "산업 제어 시스템을 위한 자기회귀 잔차 기반 경보 및 LLM 설명형 근본 원인 분석",
+  "title_ko": "",
   "authors": "Hwang, J., Suh, D.*",
   "author_role": "corresponding",
   "venue": "IEEE Access",
